@@ -5,7 +5,7 @@ Pros:
 - installs with condaforge (I downgraded python to 3.10). I did:
 ```
 conda install anaconda::pyqt
-pip install silx orange3
+pip install orange3
 ```
 
 
