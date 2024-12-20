@@ -2,7 +2,7 @@ Pros:
 -----
 - working with any python
 - packs well using pyproject.toml
-- installs with condaforge. I did:
+- installs with condaforge (I downgraded python to 3.10). I did:
 ```
 conda install anaconda::pyqt
 pip install silx orange3
