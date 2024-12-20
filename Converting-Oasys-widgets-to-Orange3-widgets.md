@@ -44,7 +44,7 @@ class OWxxx(OWWidget):
 ...
 
 ```
-- modify input functions
+- decorate input functions
 ```
 
     @Inputs.data1
