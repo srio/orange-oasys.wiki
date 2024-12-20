@@ -2,7 +2,8 @@ Pros:
 -----
 - working with any python
 - packs well using pyproject.toml
-- installs with condaforge (I downgraded python to 3.10). I did:
+- accepts addons pip-packeted as recommended in PEP 625
+- installs well with condaforge (I used python 3.12.8). To install it, after installing miniforge, I did:
 ```
 conda install anaconda::pyqt
 pip install orange3
