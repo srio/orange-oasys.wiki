@@ -1,6 +1,10 @@
-Welcome to the orange-oasys wiki!
 
-Installation as developper:
+
+Installation of miniforge (uses python 3.12.8)
+
+
+
+Installation of orange-oasys as developper:
 ```
 pip install -e .
 ```
